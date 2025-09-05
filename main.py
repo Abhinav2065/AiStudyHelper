@@ -69,7 +69,7 @@ def response(text, cardNum):
     )
 
     # 3. Define the chat conversation
-    model_name = "gpt-oss-20b"
+    model_name = "gpt-oss-120b"
 
     messages = [
         {"role": "system", "content": f"You are making notes from a text file, you only output a python dictionary Make about {cardNum} flashcards + or - 3. Also don't give the output in ```python code ```. Do not make any mistakes on the syntax of the dict pleaseee"},
